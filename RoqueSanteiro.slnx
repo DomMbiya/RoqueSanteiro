@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="RoqueSanteiro.API/RoqueSanteiro.API.csproj" />
+  <Project Path="RoqueSanteiro.Application/RoqueSanteiro.Application.csproj" />
+  <Project Path="RoqueSanteiro.Domain/RoqueSanteiro.Domain.csproj" />
+  <Project Path="RoqueSanteiro.Infrastructure/RoqueSanteiro.Infrastructure.csproj" />
+</Solution>

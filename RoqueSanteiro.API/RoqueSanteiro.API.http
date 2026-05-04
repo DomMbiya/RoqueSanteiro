@@ -1,0 +1,6 @@
+@RoqueSanteiro.API_HostAddress = http://localhost:5222
+
+GET {{RoqueSanteiro.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

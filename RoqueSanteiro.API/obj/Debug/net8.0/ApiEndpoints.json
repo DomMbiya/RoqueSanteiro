@@ -1,0 +1,12 @@
+[
+  {
+    "ContainingType": "TesteController",
+    "Method": "Criar",
+    "RelativePath": "api/Teste",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

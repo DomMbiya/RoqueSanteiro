@@ -1,0 +1,15 @@
+C:\Users\oraym\source\repos\RoqueSanteiro\RoqueSanteiro.Application\bin\Debug\net8.0\RoqueSanteiro.Application.deps.json
+C:\Users\oraym\source\repos\RoqueSanteiro\RoqueSanteiro.Application\bin\Debug\net8.0\RoqueSanteiro.Application.dll
+C:\Users\oraym\source\repos\RoqueSanteiro\RoqueSanteiro.Application\bin\Debug\net8.0\RoqueSanteiro.Application.pdb
+C:\Users\oraym\source\repos\RoqueSanteiro\RoqueSanteiro.Application\bin\Debug\net8.0\RoqueSanteiro.Domain.dll
+C:\Users\oraym\source\repos\RoqueSanteiro\RoqueSanteiro.Application\bin\Debug\net8.0\RoqueSanteiro.Domain.pdb
+C:\Users\oraym\source\repos\RoqueSanteiro\RoqueSanteiro.Application\obj\Debug\net8.0\RoqueSanteiro.Application.csproj.AssemblyReference.cache
+C:\Users\oraym\source\repos\RoqueSanteiro\RoqueSanteiro.Application\obj\Debug\net8.0\RoqueSanteiro.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\oraym\source\repos\RoqueSanteiro\RoqueSanteiro.Application\obj\Debug\net8.0\RoqueSanteiro.Application.AssemblyInfoInputs.cache
+C:\Users\oraym\source\repos\RoqueSanteiro\RoqueSanteiro.Application\obj\Debug\net8.0\RoqueSanteiro.Application.AssemblyInfo.cs
+C:\Users\oraym\source\repos\RoqueSanteiro\RoqueSanteiro.Application\obj\Debug\net8.0\RoqueSanteiro.Application.csproj.CoreCompileInputs.cache
+C:\Users\oraym\source\repos\RoqueSanteiro\RoqueSanteiro.Application\obj\Debug\net8.0\RoqueSan.006AFF6F.Up2Date
+C:\Users\oraym\source\repos\RoqueSanteiro\RoqueSanteiro.Application\obj\Debug\net8.0\RoqueSanteiro.Application.dll
+C:\Users\oraym\source\repos\RoqueSanteiro\RoqueSanteiro.Application\obj\Debug\net8.0\refint\RoqueSanteiro.Application.dll
+C:\Users\oraym\source\repos\RoqueSanteiro\RoqueSanteiro.Application\obj\Debug\net8.0\RoqueSanteiro.Application.pdb
+C:\Users\oraym\source\repos\RoqueSanteiro\RoqueSanteiro.Application\obj\Debug\net8.0\ref\RoqueSanteiro.Application.dll

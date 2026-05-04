@@ -1,0 +1,11 @@
+C:\Users\oraym\source\repos\RoqueSanteiro\RoqueSanteiro.Domain\bin\Debug\net8.0\RoqueSanteiro.Domain.deps.json
+C:\Users\oraym\source\repos\RoqueSanteiro\RoqueSanteiro.Domain\bin\Debug\net8.0\RoqueSanteiro.Domain.dll
+C:\Users\oraym\source\repos\RoqueSanteiro\RoqueSanteiro.Domain\bin\Debug\net8.0\RoqueSanteiro.Domain.pdb
+C:\Users\oraym\source\repos\RoqueSanteiro\RoqueSanteiro.Domain\obj\Debug\net8.0\RoqueSanteiro.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\oraym\source\repos\RoqueSanteiro\RoqueSanteiro.Domain\obj\Debug\net8.0\RoqueSanteiro.Domain.AssemblyInfoInputs.cache
+C:\Users\oraym\source\repos\RoqueSanteiro\RoqueSanteiro.Domain\obj\Debug\net8.0\RoqueSanteiro.Domain.AssemblyInfo.cs
+C:\Users\oraym\source\repos\RoqueSanteiro\RoqueSanteiro.Domain\obj\Debug\net8.0\RoqueSanteiro.Domain.csproj.CoreCompileInputs.cache
+C:\Users\oraym\source\repos\RoqueSanteiro\RoqueSanteiro.Domain\obj\Debug\net8.0\RoqueSanteiro.Domain.dll
+C:\Users\oraym\source\repos\RoqueSanteiro\RoqueSanteiro.Domain\obj\Debug\net8.0\refint\RoqueSanteiro.Domain.dll
+C:\Users\oraym\source\repos\RoqueSanteiro\RoqueSanteiro.Domain\obj\Debug\net8.0\RoqueSanteiro.Domain.pdb
+C:\Users\oraym\source\repos\RoqueSanteiro\RoqueSanteiro.Domain\obj\Debug\net8.0\ref\RoqueSanteiro.Domain.dll

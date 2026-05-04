@@ -1,0 +1,17 @@
+C:\Users\oraym\source\repos\RoqueSanteiro\RoqueSanteiro.Infrastructure\bin\Debug\net8.0\RoqueSanteiro.Infrastructure.deps.json
+C:\Users\oraym\source\repos\RoqueSanteiro\RoqueSanteiro.Infrastructure\bin\Debug\net8.0\RoqueSanteiro.Infrastructure.runtimeconfig.json
+C:\Users\oraym\source\repos\RoqueSanteiro\RoqueSanteiro.Infrastructure\bin\Debug\net8.0\RoqueSanteiro.Infrastructure.dll
+C:\Users\oraym\source\repos\RoqueSanteiro\RoqueSanteiro.Infrastructure\bin\Debug\net8.0\RoqueSanteiro.Infrastructure.pdb
+C:\Users\oraym\source\repos\RoqueSanteiro\RoqueSanteiro.Infrastructure\bin\Debug\net8.0\RoqueSanteiro.Domain.dll
+C:\Users\oraym\source\repos\RoqueSanteiro\RoqueSanteiro.Infrastructure\bin\Debug\net8.0\RoqueSanteiro.Domain.pdb
+C:\Users\oraym\source\repos\RoqueSanteiro\RoqueSanteiro.Infrastructure\obj\Debug\net8.0\RoqueSanteiro.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\oraym\source\repos\RoqueSanteiro\RoqueSanteiro.Infrastructure\obj\Debug\net8.0\RoqueSanteiro.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\oraym\source\repos\RoqueSanteiro\RoqueSanteiro.Infrastructure\obj\Debug\net8.0\RoqueSanteiro.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\oraym\source\repos\RoqueSanteiro\RoqueSanteiro.Infrastructure\obj\Debug\net8.0\RoqueSanteiro.Infrastructure.AssemblyInfo.cs
+C:\Users\oraym\source\repos\RoqueSanteiro\RoqueSanteiro.Infrastructure\obj\Debug\net8.0\RoqueSanteiro.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\oraym\source\repos\RoqueSanteiro\RoqueSanteiro.Infrastructure\obj\Debug\net8.0\RoqueSan.C75E45EE.Up2Date
+C:\Users\oraym\source\repos\RoqueSanteiro\RoqueSanteiro.Infrastructure\obj\Debug\net8.0\RoqueSanteiro.Infrastructure.dll
+C:\Users\oraym\source\repos\RoqueSanteiro\RoqueSanteiro.Infrastructure\obj\Debug\net8.0\refint\RoqueSanteiro.Infrastructure.dll
+C:\Users\oraym\source\repos\RoqueSanteiro\RoqueSanteiro.Infrastructure\obj\Debug\net8.0\RoqueSanteiro.Infrastructure.pdb
+C:\Users\oraym\source\repos\RoqueSanteiro\RoqueSanteiro.Infrastructure\obj\Debug\net8.0\RoqueSanteiro.Infrastructure.genruntimeconfig.cache
+C:\Users\oraym\source\repos\RoqueSanteiro\RoqueSanteiro.Infrastructure\obj\Debug\net8.0\ref\RoqueSanteiro.Infrastructure.dll
